@@ -24,8 +24,8 @@ ASP.NET Core (.NET 10), Entity Framework Core, PostgreSQL, plain HTML/CSS/JavaSc
 You need the [.NET 10 SDK](https://dotnet.microsoft.com/download) and [Docker](https://www.docker.com/).
 
 ```
-git clone https://github.com/Andrey06123/Chess-Tournamet-Manager.git
-cd Chess-Tournamet-Manager
+git clone https://github.com/Andrey06123/Chess-Tournament-Manager.git
+cd Chess-Tournament-Manager
 docker compose up -d --wait
 dotnet run --project src/ChessTournament.Api
 ```
