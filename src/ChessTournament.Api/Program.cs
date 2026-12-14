@@ -22,6 +22,8 @@ builder.Services.AddExceptionHandler<AppExceptionHandler>();
 var app = builder.Build();
 
 app.UseExceptionHandler();
+app.UseDefaultFiles();
+app.UseStaticFiles();
 app.MapControllers();
 
 if (app.Environment.IsDevelopment())
